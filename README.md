@@ -64,3 +64,7 @@ I'm usually planning my next trip or heading outdoors, listening to music or mak
 I'm open to full-stack roles and interesting product problems. The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/mansi-jayswal-97a2b321b/) or [jayswalmansi20@gmail.com](mailto:jayswalmansi20@gmail.com).
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0E4A55&height=110&section=footer" alt="" />
+
+To know more - please find my resume here:
+[Mansi_Jayswal_Resume_FullStack.pdf](https://github.com/user-attachments/files/36833886/Mansi_Jayswal_Resume_FullStack.pdf)
+
